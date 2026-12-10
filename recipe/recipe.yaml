@@ -1,5 +1,5 @@
 context:
-  version: "1.2.0"
+  version: "1.3.0"
 
 package:
   name: aresys-io
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/a/aresys-io/aresys_io-${{ version }}.tar.gz
-    sha256: 521a7b30cef01d13efd65a45c557ca05c9a3df9a16a5295deee15e2f2e31fc30
+    sha256: 74b23692fd76030cf9de7ce1ed6e3e9288d63fe8b01ca707e37ffafa55a25766
 
 build:
   number: 0
